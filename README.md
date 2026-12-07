@@ -266,6 +266,10 @@ Common entry points:
 - [Verification Matrix](docs/verification-matrix.md): what local checks prove and how coverage is tracked.
 - [Contributing](CONTRIBUTING.md), [Releasing](RELEASING.md), and [Security](SECURITY.md): project operations.
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=demo-machine), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 [MIT](LICENSE)
